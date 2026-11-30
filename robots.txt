@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /js/
+Disallow: /css/
+
+Sitemap: https://bogdanmerzlikin123456-source.github.io/anna-lashes/sitemap.xml

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#f7f2ea"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#b08d57" stroke-width="1.4"/>
+  <text x="32" y="39" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#8c6a3c">АН</text>
+</svg>
